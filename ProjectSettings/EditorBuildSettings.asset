@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part1/Ex02_SpinningSquare/Ex02.unity
+    guid: 2e40b324e0e37427396e734f4a38b6ef
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part1/Ex04_GameObjectsAndComponents/Ex04.unity
+    guid: 1d868ab09c9b1478caabc80938897c06
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part1/Ex05_MinimalCSharp/Ex05.unity
+    guid: a1d2031bcfbcc49fbb83df5d8bb4db16
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part1/Ex09_SelfSpawningPrefabs/Ex09.unity
+    guid: bcdd56df321004395aa00951623a5abd
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part1/Ex10_CatchTheFruit/Ex10.unity
+    guid: a32b9664b70c449da95296be7b06e008
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part2/Ex11_MoveWithYourFinger/Ex11.unity
+    guid: d58433caf86f647eda372eab38f5be07
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part2/Ex12_SwipeAndThrow/Ex12.unity
+    guid: 68a9c3b6eede34c39bbc866760db58a6
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part2/Ex13_Physics2D/Ex13.unity
+    guid: 588c399e3784b4f3690cdb5f7e3afab7
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part2/Ex14_CollisionsAndTriggers/Ex14.unity
+    guid: a2a28eb67b6e444e0967affeeaf432d5
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part2/Ex15_ScoreSystem/Ex15.unity
+    guid: fb82cafd4fa294a2b9b5ed25ba24526f
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part2/Ex16_TimerAndCountdown/Ex16.unity
+    guid: ca7babae7b0634ad8a13a6724a50f36a
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part2/Ex17_FlipAtTheRightMoment/Ex17.unity
+    guid: 993e18a342a2a40a6a244d027738d54f
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part2/Ex18_ObstacleSpawner/Ex18.unity
+    guid: b0ce71115e04b43b3b667f22aeeb5feb
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part2/Ex19_LivesAndGameOver/Ex19.unity
+    guid: 99a3350f925e9439192f15f0f27a5fd2
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part2/Ex20_SortByColor/Ex20.unity
+    guid: 31d8145e905af4852a3186804f926d3b
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part3/Ex24_Animation2D/Ex24.unity
+    guid: 5fedc3db310054108bc5d4fbaf347677
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part3/Ex25_SquashAndStretch/Ex25.unity
+    guid: 512efa2480f574655a60944446ff4a5a
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part3/Ex26_Particles/Ex26.unity
+    guid: 95e7ab2c3619c4540974caeaf7755d68
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part3/Ex27_ShakeAndSlowMotion/Ex27.unity
+    guid: 1161c010ef40f450ab63153e81a69e4e
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part3/Ex28_MusicAndSoundEffects/Ex28.unity
+    guid: a9c94f07ada024342b4574f883033fc6
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part3/Ex29_SafeArea/Ex29.unity
+    guid: 811d555d1a65f4030b64e2ca9576c72f
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part4/Ex34_LevelsWithScriptableObjects/Ex34.unity
+    guid: 1faac9bc20de24a74a40391766cb5055
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part4/Ex35_MenuAndPause/Menu.unity
+    guid: ad287d0321f3a4e109a41ccdfd349777
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part4/Ex35_MenuAndPause/Game.unity
+    guid: 433e4e911143f46c69f6e31719af4292
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part4/Ex36_SaveProgress/Ex36.unity
+    guid: 35d57b749b96441b7834d96ca5737490
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part4/Ex37_CoinsAndShop/Ex37.unity
+    guid: 6d7eea88a721b4f9384922b7647b6302
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part4/Ex38_AchievementsAndHighScores/Ex38.unity
+    guid: c1110ab8f830e4a509c5666a1fd88be1
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part5/Ex41_OptimizeWithPool/Ex41.unity
+    guid: 0df549a64d61a400d8d5de5b7471c658
+  - enabled: 1
+    path: Assets/CreateYourVideoGame/Exercises/Part5/Ex45_Analytics/Ex45.unity
+    guid: bf623116cb0d449839c8cf702f7c89f5
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0
